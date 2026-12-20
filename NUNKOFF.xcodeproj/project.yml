@@ -1,0 +1,28 @@
+name: NUNKOFF
+
+options:
+  bundleIdPrefix: com.nunkoff
+
+targets:
+  NUNKOFF:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - NUNKOFF
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nunkoff.app
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+
+  NUNKOFFMonitor:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - NUNKOFFMonitor
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nunkoff.app.monitor
+        SWIFT_VERSION: 5.0
